@@ -16,7 +16,9 @@ In the case of defining $TP$, I flip Karimaghaloo's definition and, instead of b
 > The number of ground truth lesions that have been overlapped with at least one voxel with the predicted mask.
 
 [^1]: The original definition of TP by Karimaghaloo et al. is:  
+
     *We consider a detected region as a true positive (TP) if it has at least one voxel overlapping with our ground truth.*  
+    
     The consequences of my change in this definition is that $TP$ and $FP$ do not sum to the total number of lesions in prediction anymore.
 
 In turn, $FP$ is defined as:
